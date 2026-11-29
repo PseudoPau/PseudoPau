@@ -1,6 +1,7 @@
 # PseudoPau
 
-建筑背景，做工具和空间体验。现在把 AI 当成工作方式：一个人从想法做到能用的东西。
+3D x AI x HCI
+从想法做到能用的东西。
 
 ## 在做的
 
@@ -20,4 +21,4 @@ TypeScript · Python · Three.js / WebGL · 浏览器扩展 · CadQuery · 把 A
 
 ## 早期探索（已归档）
 
-LogiGraph、R2R。留着是为了记住当时在想什么，不再维护。
+LogiGraph、R2R、aiCAD、test、BeautifulWorld、Graybox。
