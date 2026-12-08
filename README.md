@@ -70,6 +70,6 @@
 
 ## 在找 / Open to work
 
-AI 产品 /（0→1→100）/ 设计工程 方向的工作。
+在看 AI 产品、设计策划和 worldbuilding 相关的机会。
 
-*AI product roles (0→1→100) and design engineering.*
+*Open to opportunities in AI product, game design, and worldbuilding.*
