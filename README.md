@@ -35,8 +35,8 @@
 
 ### Eveneedle
 
-把从宇宙大爆炸到 2026 年的事件挂在一座斜着的时间装置上：公元 0 年是刻度，远古压缩成倒锥，近现代拉伸成梭形。  
-*A slanted time apparatus for 13.8 billion years: a year-zero dial, an ancient cone, and a modern spindle.*
+把从宇宙大爆炸到 2026 年的 500 个事件挂在一座斜着的时间装置上：时间圆盘等大，半径按当前最大距离归一化，远古时间轴压缩、近现代拉伸。  
+*A slanted time apparatus for 13.8 billion years: equal disks normalized to the current maximum distance, with compressed deep time and a stretched modern era.*
 
 [网站 / Website](https://pseudopau.github.io/Eveneedle/) · [仓库 / Repository](https://github.com/PseudoPau/Eveneedle)
 
