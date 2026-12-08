@@ -33,6 +33,13 @@
 
 [网站 / Website](https://pseudopau.github.io/create-junior) · [体验工作台 / Try the workbench](https://junior-workbench.vercel.app/?sample=cafe-chair&ready=1) · [仓库 / Repository](https://github.com/PseudoPau/create-junior)
 
+### Eveneedle
+
+把从宇宙大爆炸到 2026 年的事件挂在一座斜着的时间装置上：公元 0 年是刻度，远古压缩成倒锥，近现代拉伸成梭形。  
+*A slanted time apparatus for 13.8 billion years: a year-zero dial, an ancient cone, and a modern spindle.*
+
+[网站 / Website](https://pseudopau.github.io/Eveneedle/) · [仓库 / Repository](https://github.com/PseudoPau/Eveneedle)
+
 ## 写作 / Publication
 
 ### Spark
