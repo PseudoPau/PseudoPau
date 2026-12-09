@@ -35,8 +35,8 @@
 
 ### Eveneedle
 
-把从宇宙大爆炸到 2026 年的 500 个事件挂在一座斜着的时间装置上：时间圆盘等大，半径按当前最大距离归一化，远古时间轴压缩、近现代拉伸。  
-*A slanted time apparatus for 13.8 billion years: equal disks normalized to the current maximum distance, with compressed deep time and a stretched modern era.*
+把从宇宙大爆炸到 2026 年的 551 个事件放进一片暗场星图：一根远古短粗、现代长细的时间轴，公元 0 年有东南西北和可编辑的观察原点。  
+*A dark star field for 13.8 billion years: a short, thick deep-time axis that thins into the modern era, with a year-zero compass and an editable observer origin.*
 
 [网站 / Website](https://pseudopau.github.io/Eveneedle/) · [仓库 / Repository](https://github.com/PseudoPau/Eveneedle)
 
