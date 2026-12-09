@@ -35,7 +35,7 @@
 
 ### Eveneedle
 
-把从宇宙大爆炸到 2026 年的 551 个事件放进一片暗场星图：一根远古短粗、现代长细的时间轴，公元 0 年有东南西北和可编辑的观察原点。  
+把从宇宙大爆炸到 2026 年的 10,000 个事件放进一片暗场星图：一根远古短粗、现代长细的时间轴，公元 0 年有东南西北和可编辑的观察原点。  
 *A dark star field for 13.8 billion years: a short, thick deep-time axis that thins into the modern era, with a year-zero compass and an editable observer origin.*
 
 [网站 / Website](https://pseudopau.github.io/Eveneedle/) · [仓库 / Repository](https://github.com/PseudoPau/Eveneedle)
