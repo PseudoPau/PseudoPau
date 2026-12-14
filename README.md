@@ -40,7 +40,7 @@
 
 [网站 / Website](https://pseudopau.github.io/spatial-canvas/) · [安装预览版 / Install preview](https://github.com/PseudoPau/spatial-canvas-releases) · [仓库 / Repository](https://github.com/PseudoPau/spatial-canvas)
 
-### Create Junior
+### Junior
 
 把喜欢的家具改造成适合自己的版本，直接做出来。  
 *Adapt the furniture you love to fit your life, and make it yourself.*
