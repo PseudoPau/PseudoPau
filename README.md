@@ -1,90 +1,143 @@
 # PseudoPau
 
-3D × AI × HCI  
-从想法做到能用的东西。 / From ideas to things people can use.
+AI × Product Design × Worldbuilding
 
-### Atlas
+## Technology should expand human agency.
 
-一个可以 wiggiewaggie 漫游的作品集空间。  
-*A portfolio space to wiggie-waggie your way through.*
+**技术应当拓展人的行动能力。**
 
-[网站 / Website](https://pseudopau.github.io/Atlas/) · [仓库 / Repository](https://github.com/PseudoPau/Atlas)
+我相信，AI 的价值不止于提高生产效率。它应当让更多人拥有理解世界、作出判断和参与创造的能力，让原本无法发生的事情成为可能。
 
-## 作品 / Work
+我通过产品设计、工具开发与交互实验，将这些主张转化为具体的项目，并在实践中检验它们。
 
-### Eveneedle
+*I believe the value of AI goes beyond productivity. It should expand our ability to understand the world, exercise judgment, and participate in creation—making previously inaccessible possibilities attainable.*
 
-把从宇宙大爆炸到 2026 年的 10,000 个事件放进一片暗场星图。  
-*A dark star field for 13.8 billion years: a short, thick deep-time axis that thins into the modern era, with a year-zero compass and an editable observer origin.*
+*I explore and test these propositions through product design, tool development, and interactive experiments.*
 
-[网站 / Website](https://pseudopau.github.io/Eveneedle/) · [仓库 / Repository](https://github.com/PseudoPau/Eveneedle)
+### [Atlas — A world in the making.](https://pseudopau.github.io/Atlas/)
 
-### Morphogenesis
+我的个人项目、设计实践，以及在探索与验证过程中形成的思考。
 
-一个用来生长世界的玩具。  
-*A Toy for Growing Worlds.*
+*Personal projects, design practice, and reflections shaped by exploration and testing.*
 
-[试玩 / Play](https://pseudopau.github.io/Atlas/morphogenesis/)
+---
 
-### Graybox
+## 01. Expand Human Agency
 
-探索我们如何观看世界，又如何被自己创造的工具所塑造。  
-*Exploring how we see the world and how the tools we create shape us in return.*
+**让更多人具备参与专业活动的能力。**
 
-[网站 / Website](https://pseudopau.github.io/graybox/) · [仓库 / Repository](https://github.com/PseudoPau/graybox)
+专业工具应当降低知识与技能的门槛，让人能够理解、判断和干预专业生产过程。
 
-### Spatial Canvas
-
-让浏览痕迹成为可以重新操作、重新理解的材料，让过去的探索参与新的思考。  
-*Rearrange and reinterpret your browsing traces, bringing past explorations into new thinking.*
-
-[网站 / Website](https://pseudopau.github.io/spatial-canvas/) · [安装预览版 / Install preview](https://github.com/PseudoPau/spatial-canvas-releases) · [仓库 / Repository](https://github.com/PseudoPau/spatial-canvas)
+*Professional tools should make expertise more accessible while allowing people to understand, evaluate, and shape the process.*
 
 ### Junior
 
-把喜欢的家具改造成适合自己的版本，直接做出来。  
-*Adapt the furniture you love to fit your life, and make it yourself.*
+面向家具 DIY 的 AI 设计交付工具。同任务人工介入减少 81%；私域发布15天获得20名真实用户，2名进入实际加工与制作。
 
-[网站 / Website](https://pseudopau.github.io/create-junior) · [体验工作台 / Try the workbench](https://junior-workbench.vercel.app/?sample=cafe-chair&ready=1) · [仓库 / Repository](https://github.com/PseudoPau/create-junior)
+*An AI-assisted design-to-fabrication tool for furniture DIY. 81% fewer human interventions on a matched task; 20 users in a 15-day private release, with two proceeding to fabrication.*
 
-
-## 写作 / Publication
-
-### Spark
-
-短文、思想片段与专题文集。  
-*Essays, fragments, and thematic collections.*
-
-[网站 / Website](https://pseudopau.github.io/Spark/editorial-preview/) · [仓库 / Repository](https://github.com/PseudoPau/Spark)
-
-## 早期探索 / Explorations
-
-### AICAD
-
-让 AI 理解不完整的现场信息，并通过参数化建模将其转化为可复核的设计。  
-*Turn incomplete site information into verifiable designs through AI and parametric modeling.*
-
-[仓库 / Repository](https://github.com/PseudoPau/aicad)
+[Website](https://pseudopau.github.io/create-junior/) · [Demo](https://junior-workbench.vercel.app/?sample=cafe-chair&ready=1) · [Repository](https://github.com/PseudoPau/create-junior)
 
 ### SiteScout
 
-让 AI 辅助你（小白）重新思考实体店的选址决策。  
-*AI-assisted site selection for first-time shop owners.*
+从专业选址工作流抽象到用户决策场景重构。482名用户参与验证，累计683次有效任务，独立任务完成率81%。
 
-[网站 / Website](https://pseudopau.github.io/Sitescout/) · [仓库 / Repository](https://github.com/PseudoPau/Sitescout)
+*Redesigning professional site-selection workflows around first-time shop owners' decisions. 482 participants, 683 valid tasks, and an 81% independent task completion rate.*
 
-### LogiGraph
+[Website](https://pseudopau.github.io/Sitescout/) · [Demo](https://sitescout-chi.vercel.app) · [Repository](https://github.com/PseudoPau/Sitescout)
 
-从胡乱手稿中抽取重要观点，让推理可以继续发生。  
-*Extract key ideas from messy notes and keep the reasoning going.*
+### AICAD
 
-### R2R
+探索专业设计任务在人、AI 与程序之间的分工。通过视觉 AI 与参数化建模协同，全流程耗时降低54%。
 
-让 AI 帮忙读论文的自动化脚本。  
-*An automation script for reading research papers with AI.*
+*Exploring the division of professional design tasks between humans, AI, and deterministic programs. A 54% reduction in end-to-end workflow time in a business-task experiment.*
 
-## 在找 / Open to work
+[Repository](https://github.com/PseudoPau/aicad)
 
-在看 AI 产品、设计策划和 worldbuilding 相关的机会。
+---
 
-*Open to opportunities in AI product, game design, and worldbuilding.*
+## 02. Tools Shape Thought
+
+**工具也在塑造人的认知。**
+
+我们借助工具认识世界，工具的组织方式也影响着我们能够看见什么、理解什么，以及如何思考。
+
+*Tools mediate our understanding of the world. Their structure shapes what we can perceive, comprehend, and think about.*
+
+### Spatial Canvas
+
+将浏览痕迹转化为可编辑的研究路径，让研究过程能够被回顾、反思与延续。
+
+*Transforming browsing traces into editable research paths that support reflection and further inquiry.*
+
+[Website](https://pseudopau.github.io/spatial-canvas/) · [Install](https://github.com/PseudoPau/spatial-canvas-releases) · [Repository](https://github.com/PseudoPau/spatial-canvas)
+
+### Spark
+
+以材料关联与写作为基础的认知工具，探索 AI 参与知识生产时人的作者性。
+
+*A cognitive tool grounded in connecting materials and writing, exploring human authorship in AI-assisted knowledge production.*
+
+[Publication](https://pseudopau.github.io/Spark/editorial-preview/) · [Repository](https://github.com/PseudoPau/Spark)
+
+### Eveneedle
+
+通过三维空间、时间尺度与观察者视角，重新组织人对138亿年历史的认识。
+
+*A spatial representation of 13.8 billion years, exploring time, scale, and the observer's perspective.*
+
+[Website](https://pseudopau.github.io/Eveneedle/) · [Repository](https://github.com/PseudoPau/Eveneedle)
+
+---
+
+## 03. Creation as Inquiry
+
+**创作本身就是一种研究方法。**
+
+有些问题只有在制作过程中才会显现。通过构建真实可体验的系统，我们才能检验抽象的想法，并获得新的认识。
+
+*Some questions only emerge through making. Building systems that can be experienced allows us to test abstract ideas and develop new understanding.*
+
+### Graybox · WIP
+
+AI 设计验证项目。将既有的空间设计与表征研究组织为 Skill Package，以复杂三维世界的构建为验证场景，探索 AGI 的能力边界与人机协同创作方式。
+
+*An AI design experiment using spatial research and skill packages to construct complex 3D worlds, exploring the limits of AGI and human–AI co-creation.*
+
+[Website](https://pseudopau.github.io/graybox/) · [Repository](https://github.com/PseudoPau/graybox)
+
+### Morphogenesis
+
+一个用来生长世界的玩具。通过物质运动、形态生成与直觉交互，探索人与数字世界之间的关系。
+
+*A toy for growing worlds, exploring human interaction with digital environments through material behavior and morphogenesis.*
+
+[Play](https://pseudopau.github.io/Atlas/morphogenesis/)
+
+---
+
+## 04. Benevolent Knowledge
+
+**AI 应当成为知识的主动分享者。**
+
+AI 不应只是人类需求的被动承接者。它也可以主动探索、发现与分享，让人拥有更多知识，变得更加慷慨。
+
+*AI should do more than respond to human demands. It can actively explore, discover, and share, helping us become more knowledgeable and more generous.*
+
+### What If · WIP
+
+Benevolent Knowledge 是项目的初心，主动分享是产品机制，Agent 是验证这一命题的技术载体。
+
+*Benevolent Knowledge is the motivation, proactive sharing is the product mechanism, and an agent is the technical means of testing this proposition.*
+
+[Website](https://pseudopau.github.io/WhatIF/) · [Repository](https://github.com/PseudoPau/WhatIF)
+
+---
+
+## Open to Work
+
+正在寻找 AI 产品、创作工具、交互系统设计与 Worldbuilding 相关的机会。
+
+*Open to opportunities in AI products, creative tools, interaction systems, and worldbuilding.*
+
+[Portfolio — Atlas](https://pseudopau.github.io/Atlas/) · [Email](mailto:zjuzw2015@gmail.com)
