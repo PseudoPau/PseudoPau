@@ -32,25 +32,25 @@ AI × Product Design × Worldbuilding
 
 ### Junior
 
-面向家具 DIY 的 AI 设计交付工具。同任务人工介入减少 81%；私域发布15天获得20名真实用户，2名进入实际加工与制作。
+面向家具 DIY 的 AI 设计交付工具。在同一 IKEA PS 2026 折叠椅设计任务中，相较通用 AI，人工介入次数减少约81%；私域发布15天获得20名真实用户，2名进入实际加工与制作。
 
-*An AI-assisted design-to-fabrication tool for furniture DIY. 81% fewer human interventions on a matched task; 20 users in a 15-day private release, with two proceeding to fabrication.*
+*An AI-assisted design-to-fabrication tool for furniture DIY. In a single matched IKEA PS 2026 folding-chair design task, approximately 81% fewer human interventions than general-purpose AI; 20 users in a 15-day private release, with two proceeding to fabrication.*
 
 [Website](https://pseudopau.github.io/create-junior/) · [Demo](https://junior-workbench.vercel.app/?sample=cafe-chair&ready=1) · [Repository](https://github.com/PseudoPau/create-junior)
 
 ### SiteScout
 
-从专业选址工作流抽象到用户决策场景重构。482名用户参与验证，累计683次有效任务，独立任务完成率81%。
+面向首次开店者的选址与商业决策工具。从专业选址工作流抽象到用户决策场景重构。482名用户参与验证，累计683次有效任务，独立任务完成率81%。
 
-*Redesigning professional site-selection workflows around first-time shop owners' decisions. 482 participants, 683 valid tasks, and an 81% independent task completion rate.*
+*A site-selection and business decision tool for first-time shop owners, redesigned around their decisions. 482 participants, 683 valid task attempts, and an 81% independent task completion rate.*
 
 [Website](https://pseudopau.github.io/Sitescout/) · [Demo](https://sitescout-chi.vercel.app) · [Repository](https://github.com/PseudoPau/Sitescout)
 
-### AICAD
+### AICAD · Archived
 
-探索专业设计任务在人、AI 与程序之间的分工。通过视觉 AI 与参数化建模协同，全流程耗时降低54%。
+探索专业设计任务在人、AI 与程序之间的分工。真实业务计时实验中，通过视觉 AI 与参数化建模协同，全流程耗时降低54%。原始计时记录尚未归档；当前为封存原型。
 
-*Exploring the division of professional design tasks between humans, AI, and deterministic programs. A 54% reduction in end-to-end workflow time in a business-task experiment.*
+*Exploring the division of professional design tasks between humans, AI, and deterministic programs. A 54% reduction in end-to-end workflow time in a business-task experiment using visual AI and parametric modeling. Raw timing records are not yet archived; the current prototype is archived.*
 
 [Repository](https://github.com/PseudoPau/aicad)
 
@@ -64,13 +64,13 @@ AI × Product Design × Worldbuilding
 
 *Tools mediate our understanding of the world. Their structure shapes what we can perceive, comprehend, and think about.*
 
-### Spatial Canvas
+### Spatial Canvas · Preview
 
 将浏览痕迹转化为可编辑的研究路径，让研究过程能够被回顾、反思与延续。
 
 *Transforming browsing traces into editable research paths that support reflection and further inquiry.*
 
-[Website](https://pseudopau.github.io/spatial-canvas/) · [Install](https://github.com/PseudoPau/spatial-canvas-releases) · [Repository](https://github.com/PseudoPau/spatial-canvas)
+[Website](https://pseudopau.github.io/spatial-canvas/) · [Install preview](https://github.com/PseudoPau/spatial-canvas-releases/releases) · [Repository](https://github.com/PseudoPau/spatial-canvas)
 
 ### Spark
 
@@ -112,7 +112,7 @@ AI 设计验证项目。将既有的空间设计与表征研究组织为 Skill P
 
 *A toy for growing worlds, exploring human interaction with digital environments through material behavior and morphogenesis.*
 
-[Play](https://pseudopau.github.io/Atlas/morphogenesis/)
+[Play](https://pseudopau.github.io/Atlas/morphogenesis/) · [Repository](https://github.com/PseudoPau/morphogenesis)
 
 ---
 
